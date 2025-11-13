@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domínio de E-mail Verificado | John Vitor</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #000;
+            --shine: #ffffff;
+            --shine2: #d3d3d3;
+            --shine-gradient: linear-gradient(135deg, #d3d3d3, #ffffff);
+        }
+
+        * {
+            margin: auto;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: var(--bg);
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .title {
+            font-family: "Syne", sans-serif;
+            font-size: 42px;
+            letter-spacing: 6px;
+            font-weight: 800;
+            margin-top: 80px;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            opacity: .75;
+            font-size: 16px;
+            line-height: 150%;
+            max-width: 550px;
+            margin: 0 auto;
+        }
+
+        .box {
+            margin-top: 50px;
+            border: 1px solid rgba(255,255,255,0.15);
+            padding: 35px;
+            border-radius: 8px;
+            display: inline-block;
+            max-width: 500px;
+            width: 100%;
+            background: rgba(255,255,255,0.02);
+            backdrop-filter: blur(4px);
+        }
+
+        .btn {
+            margin-top: 35px;
+            font-family: "Syne", sans-serif;
+            background: var(--shine-gradient);
+            color: black;
+            border-radius: 6px;
+            padding: 10px 26px;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            cursor: pointer;
+            display: inline-block;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            opacity: 0.85;
+            transform: translateY(-2px);
+        }
+
+        .domain {
+            font-family: "Syne", sans-serif;
+            font-size: 18px;
+            letter-spacing: 1px;
+            font-weight: 600;
+            margin-top: 10px;
+            color: var(--shine2);
+        }
+
+        footer {
+            margin-top: 80px;
+            opacity: 0.45;
+            font-size: 12px;
+            letter-spacing: 1px;
+            line-height: 160%;
+            margin-bottom: 20px;
+        }
+
+        footer span {
+            font-family: "Syne", sans-serif;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        /* ------------------- */
+        /* MOBILE OPTIMIZATION */
+        /* ------------------- */
+        @media (max-width: 600px) {
+            .title {
+                font-size: 32px;
+                letter-spacing: 4px;
+                margin-top: 50px;
+            }
+
+            .subtitle {
+                font-size: 14px;
+                line-height: 150%;
+                padding: 0 5px;
+            }
+
+            .box {
+                margin-top: 35px;
+                padding: 25px;
+            }
+
+            .domain {
+                font-size: 16px;
+            }
+
+            .btn {
+                padding: 10px 22px;
+                font-size: 13px;
+            }
+
+            footer {
+                font-size: 11px;
+                margin-top: 50px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<h1 class="title">DOMÍNIO DE E-MAIL</h1>
+
+<p class="subtitle">
+    Você acessou um dos domínios oficiais de envio de e-mails utilizados por
+    <strong style="color: var(--shine)">John Vitor</strong>.
+    <br><br>
+    Este domínio faz parte da nossa infraestrutura segura de e-mails, usada exclusivamente para
+    <strong>comunicações verificadas, notificações e mensagens de contato</strong>.
+    <br><br>
+    Se você chegou aqui após clicar em um link de e-mail, está tudo certo e é totalmente legítimo.
+</p>
+
+<div class="box">
+    <p style="opacity: .8; font-size: 14px; margin-bottom: 8px;">
+        Domínio autenticado e ativo:
+    </p>
+
+    <p class="domain">
+        <script>document.write(window.location.hostname);</script>
+    </p>
+
+    <a href="https://johnvitor.com">
+        <div class="btn">IR PARA O SITE OFICIAL</div>
+    </a>
+</div>
+
+<footer>
+    <span>JOHN VITOR</span> • Infraestrutura Oficial de E-mail<br>
+    Este domínio é protegido e autenticado com SPF, DKIM e DMARC.
+</footer>
+
+</body>
+</html>
